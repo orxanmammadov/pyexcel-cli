@@ -1,4 +1,3 @@
-nose
 codecov
 coverage
 flake8
@@ -8,3 +7,10 @@ collective.checkdocs
 pygments
 moban
 moban_jinja2_github
+# Use the maintained nosetests runner on Python 3.12+.
+pynose>=1.5.6
+pyexcel-xls
+pyexcel-xlsx
+pyexcel-ods3
+# Use the upstream JSON generator fix (pyexcel-text#33) until the next release.
+pyexcel-text @ https://github.com/pyexcel-renderers/pyexcel-text/archive/b7002231b3f3dac9e9b2a158a22092a099506f17.zip
